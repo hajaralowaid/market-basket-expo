@@ -1,0 +1,6 @@
+pandas
+numpy
+networkx
+mlxtend
+streamlit
+plotly
